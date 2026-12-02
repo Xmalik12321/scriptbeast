@@ -36,7 +36,7 @@ Enter your input and generate scripts instantly.
 🔹 Live Demo
 
 Check the live version here:
-👉 Your Portfolio: https://muhammadtouseefsaeed.lovable.app/
+👉 Your Portfolio: 
 
 🔹 License
 
